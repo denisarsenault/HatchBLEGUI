@@ -1,0 +1,580 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06AD3F5A78CADF21A7C8A0BD /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE520168E81016021F381BA /* CoreBluetooth.framework */; };
+		0D3B292DE8289D52D63F683B /* ConnectionStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C94CC9223B2E01BDF87C4762 /* ConnectionStateTests.swift */; };
+		10B2BA0D2C3585FF543B11C5 /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21A35629960204D23E108D3D /* PreferencesView.swift */; };
+		15293CF27A77B4EC7300758A /* HatchBLEManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8114CBA20F7AAD450128D9 /* HatchBLEManager.swift */; };
+		174007D57683148DA82B7A54 /* LogWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61C0143AE3875DED9FF5C62B /* LogWindowView.swift */; };
+		2EB92AC272D1D0F45891190E /* ConnectionHistoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 644E8FC5813CC118CA9FF348 /* ConnectionHistoryTests.swift */; };
+		307D40FE1C1DF66156947728 /* HatchDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBE2AE7D3DD8017AFF18C77B /* HatchDevice.swift */; };
+		31BEFF9AC6330244288808DA /* BLELogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD7532CED0EEBF603615B018 /* BLELogger.swift */; };
+		34FFFA0CD0E97566F629A80D /* HatchBLEGUIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF4D77F9377BEC69670C3FF3 /* HatchBLEGUIApp.swift */; };
+		3F13ABEA6EB53090161CCB95 /* SignalStrengthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 692A05D8D5B414863C3A7989 /* SignalStrengthView.swift */; };
+		42E3DA68E10D75D0EE735ECF /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE520168E81016021F381BA /* CoreBluetooth.framework */; };
+		57DFE0C9BEAAD62264E5F052 /* LogEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBF86CC57C87E111985F5DC7 /* LogEntry.swift */; };
+		5DF52CA399C7AB58574730A4 /* SimulatorBLEManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6B3F2AC983AB7973114D01 /* SimulatorBLEManager.swift */; };
+		5F6D77D9836B73C086E18D17 /* ConnectionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3826AE9440B7A0CCC6990BA9 /* ConnectionState.swift */; };
+		6199B4A41278F8A070EEBBF9 /* Charts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E217502D96EBDFE74F018DE3 /* Charts.framework */; };
+		6B428E46E4EEDE39DF336F2B /* SimulatedDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = C248445EC594F6463BD3FA28 /* SimulatedDevice.swift */; };
+		6F21B5410CA419B6F49B941B /* DeviceListSidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7C69DCF371B35F395FF3A0 /* DeviceListSidebarView.swift */; };
+		8B823A33E372F310D8230D1B /* RSSISampleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4991EB1BB5F6B9B443F3FE50 /* RSSISampleTests.swift */; };
+		9CFE66A979A6E9B445CC6F77 /* BLELoggerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1875A56750C1F9B288336162 /* BLELoggerTests.swift */; };
+		ADFF9F88E6DF3269C4D09579 /* DeviceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFB10FB83A074B184B8AE33 /* DeviceDetailView.swift */; };
+		B02BD05E3C1950F44010AD78 /* SimulatorControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EBFA7F577A6D95F5A646C87 /* SimulatorControlView.swift */; };
+		B360D3F2E30A3581E12EAAEF /* MockCBPeripheral.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6E9DEBFF8C127DF34E70684 /* MockCBPeripheral.swift */; };
+		C2A9AC2003CB1430A7549323 /* HatchDeviceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A274296755FE6E21B7CD2E0A /* HatchDeviceTests.swift */; };
+		C4AB24D6ACF24669CC3A9621 /* SimulatorEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D63E0BC663B37C78C67F3B2 /* SimulatorEngine.swift */; };
+		CF8E3D0BDE6A7B2C40424CB7 /* WifiProvisioningManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A41577510EEF54840BB6C0C1 /* WifiProvisioningManager.swift */; };
+		D28A6AB04FBB4FBC1C918424 /* Charts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E217502D96EBDFE74F018DE3 /* Charts.framework */; };
+		D833890B2EBE79E05F258B00 /* DevicesWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94DC7A338B0A52A918298EA1 /* DevicesWindowView.swift */; };
+		DB753BEB38834A07349FFBC1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 32ABF658CD62DC42C6FA71D1 /* Assets.xcassets */; };
+		E056C53E87E7C3F7DFEECCB3 /* OTAUpdateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2A41999270B648EEF207DA /* OTAUpdateManager.swift */; };
+		FA755E41019BF0E42AB40638 /* CommandQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 791DD3E7863F8FA74F91F12A /* CommandQueue.swift */; };
+		FE1C25A61617F63E3B158E16 /* ConnectionHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CBCA10CDB63DF195FC812A0 /* ConnectionHistory.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8D1DBB79479635436FF16A9C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EC553E7FBC3AD0AD7AB94BDF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B140C2CC774CB0E123360FD0;
+			remoteInfo = HatchBLEGUI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0CBCA10CDB63DF195FC812A0 /* ConnectionHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionHistory.swift; sourceTree = "<group>"; };
+		0EBFA7F577A6D95F5A646C87 /* SimulatorControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorControlView.swift; sourceTree = "<group>"; };
+		1875A56750C1F9B288336162 /* BLELoggerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLELoggerTests.swift; sourceTree = "<group>"; };
+		1A2A41999270B648EEF207DA /* OTAUpdateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTAUpdateManager.swift; sourceTree = "<group>"; };
+		21A35629960204D23E108D3D /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesView.swift; sourceTree = "<group>"; };
+		32ABF658CD62DC42C6FA71D1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3826AE9440B7A0CCC6990BA9 /* ConnectionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionState.swift; sourceTree = "<group>"; };
+		4991EB1BB5F6B9B443F3FE50 /* RSSISampleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RSSISampleTests.swift; sourceTree = "<group>"; };
+		4D63E0BC663B37C78C67F3B2 /* SimulatorEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorEngine.swift; sourceTree = "<group>"; };
+		61C0143AE3875DED9FF5C62B /* LogWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogWindowView.swift; sourceTree = "<group>"; };
+		644E8FC5813CC118CA9FF348 /* ConnectionHistoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionHistoryTests.swift; sourceTree = "<group>"; };
+		692A05D8D5B414863C3A7989 /* SignalStrengthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalStrengthView.swift; sourceTree = "<group>"; };
+		791DD3E7863F8FA74F91F12A /* CommandQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandQueue.swift; sourceTree = "<group>"; };
+		7A8114CBA20F7AAD450128D9 /* HatchBLEManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HatchBLEManager.swift; sourceTree = "<group>"; };
+		7BFB10FB83A074B184B8AE33 /* DeviceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceDetailView.swift; sourceTree = "<group>"; };
+		8FE520168E81016021F381BA /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+		94DC7A338B0A52A918298EA1 /* DevicesWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicesWindowView.swift; sourceTree = "<group>"; };
+		970FB190220EDCE2E3BBCD1A /* HatchBLEGUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HatchBLEGUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9A1899387914DB9DEC71D5C5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A274296755FE6E21B7CD2E0A /* HatchDeviceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HatchDeviceTests.swift; sourceTree = "<group>"; };
+		A41577510EEF54840BB6C0C1 /* WifiProvisioningManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WifiProvisioningManager.swift; sourceTree = "<group>"; };
+		BBE2AE7D3DD8017AFF18C77B /* HatchDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HatchDevice.swift; sourceTree = "<group>"; };
+		C248445EC594F6463BD3FA28 /* SimulatedDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatedDevice.swift; sourceTree = "<group>"; };
+		C6E9DEBFF8C127DF34E70684 /* MockCBPeripheral.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockCBPeripheral.swift; sourceTree = "<group>"; };
+		C94CC9223B2E01BDF87C4762 /* ConnectionStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionStateTests.swift; sourceTree = "<group>"; };
+		CF4D77F9377BEC69670C3FF3 /* HatchBLEGUIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HatchBLEGUIApp.swift; sourceTree = "<group>"; };
+		DD7532CED0EEBF603615B018 /* BLELogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLELogger.swift; sourceTree = "<group>"; };
+		DE6B3F2AC983AB7973114D01 /* SimulatorBLEManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorBLEManager.swift; sourceTree = "<group>"; };
+		DE7C69DCF371B35F395FF3A0 /* DeviceListSidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceListSidebarView.swift; sourceTree = "<group>"; };
+		DEF93E8F8AC229A0D98BBEFA /* HatchBLEGUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HatchBLEGUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E217502D96EBDFE74F018DE3 /* Charts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Charts.framework; path = System/Library/Frameworks/Charts.framework; sourceTree = SDKROOT; };
+		EBF86CC57C87E111985F5DC7 /* LogEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogEntry.swift; sourceTree = "<group>"; };
+		F48F7D020517274D09787CF1 /* HatchBLEGUI.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HatchBLEGUI.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0E4691503AC47E43A77A7F4C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42E3DA68E10D75D0EE735ECF /* CoreBluetooth.framework in Frameworks */,
+				6199B4A41278F8A070EEBBF9 /* Charts.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E65C337919DB1E266A9D3DEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06AD3F5A78CADF21A7C8A0BD /* CoreBluetooth.framework in Frameworks */,
+				D28A6AB04FBB4FBC1C918424 /* Charts.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A39D120F96E7FC76716DA19 /* HatchBLEGUI */ = {
+			isa = PBXGroup;
+			children = (
+				C2EDC4814724351A3444C62A /* App */,
+				E406656CC2A80A1DE4512112 /* BLE */,
+				93AAA35921E07434D700BB42 /* Logging */,
+				197EF6F3D8818A6495AD3D55 /* Models */,
+				AC3E08F59EF5EC3283BE68E9 /* Simulator */,
+				3CE1AD35ECE7D699768A8BD1 /* Views */,
+				32ABF658CD62DC42C6FA71D1 /* Assets.xcassets */,
+			);
+			path = HatchBLEGUI;
+			sourceTree = "<group>";
+		};
+		197EF6F3D8818A6495AD3D55 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BBE2AE7D3DD8017AFF18C77B /* HatchDevice.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1E7EC68E24D28B488C4B3DFC = {
+			isa = PBXGroup;
+			children = (
+				0A39D120F96E7FC76716DA19 /* HatchBLEGUI */,
+				47CC364AA91805636576AD62 /* HatchBLEGUITests */,
+				A92DFF0ECCC221430B532326 /* Frameworks */,
+				61DEB054F32CA5A5B7265A5E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3CE1AD35ECE7D699768A8BD1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7BFB10FB83A074B184B8AE33 /* DeviceDetailView.swift */,
+				DE7C69DCF371B35F395FF3A0 /* DeviceListSidebarView.swift */,
+				94DC7A338B0A52A918298EA1 /* DevicesWindowView.swift */,
+				61C0143AE3875DED9FF5C62B /* LogWindowView.swift */,
+				692A05D8D5B414863C3A7989 /* SignalStrengthView.swift */,
+				0EBFA7F577A6D95F5A646C87 /* SimulatorControlView.swift */,
+				4CE6AA8CE482915AF0B82630 /* Preferences */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		47CC364AA91805636576AD62 /* HatchBLEGUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1875A56750C1F9B288336162 /* BLELoggerTests.swift */,
+				644E8FC5813CC118CA9FF348 /* ConnectionHistoryTests.swift */,
+				C94CC9223B2E01BDF87C4762 /* ConnectionStateTests.swift */,
+				A274296755FE6E21B7CD2E0A /* HatchDeviceTests.swift */,
+				4991EB1BB5F6B9B443F3FE50 /* RSSISampleTests.swift */,
+			);
+			path = HatchBLEGUITests;
+			sourceTree = "<group>";
+		};
+		4CE6AA8CE482915AF0B82630 /* Preferences */ = {
+			isa = PBXGroup;
+			children = (
+				21A35629960204D23E108D3D /* PreferencesView.swift */,
+			);
+			path = Preferences;
+			sourceTree = "<group>";
+		};
+		61DEB054F32CA5A5B7265A5E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DEF93E8F8AC229A0D98BBEFA /* HatchBLEGUI.app */,
+				970FB190220EDCE2E3BBCD1A /* HatchBLEGUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		93AAA35921E07434D700BB42 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				DD7532CED0EEBF603615B018 /* BLELogger.swift */,
+				EBF86CC57C87E111985F5DC7 /* LogEntry.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		A92DFF0ECCC221430B532326 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8FE520168E81016021F381BA /* CoreBluetooth.framework */,
+				E217502D96EBDFE74F018DE3 /* Charts.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AC3E08F59EF5EC3283BE68E9 /* Simulator */ = {
+			isa = PBXGroup;
+			children = (
+				C6E9DEBFF8C127DF34E70684 /* MockCBPeripheral.swift */,
+				C248445EC594F6463BD3FA28 /* SimulatedDevice.swift */,
+				DE6B3F2AC983AB7973114D01 /* SimulatorBLEManager.swift */,
+				4D63E0BC663B37C78C67F3B2 /* SimulatorEngine.swift */,
+			);
+			path = Simulator;
+			sourceTree = "<group>";
+		};
+		C2EDC4814724351A3444C62A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CF4D77F9377BEC69670C3FF3 /* HatchBLEGUIApp.swift */,
+				9A1899387914DB9DEC71D5C5 /* Info.plist */,
+				F48F7D020517274D09787CF1 /* HatchBLEGUI.entitlements */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C628CC861C690167EED66E90 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				0CBCA10CDB63DF195FC812A0 /* ConnectionHistory.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		E406656CC2A80A1DE4512112 /* BLE */ = {
+			isa = PBXGroup;
+			children = (
+				791DD3E7863F8FA74F91F12A /* CommandQueue.swift */,
+				3826AE9440B7A0CCC6990BA9 /* ConnectionState.swift */,
+				7A8114CBA20F7AAD450128D9 /* HatchBLEManager.swift */,
+				1A2A41999270B648EEF207DA /* OTAUpdateManager.swift */,
+				A41577510EEF54840BB6C0C1 /* WifiProvisioningManager.swift */,
+				C628CC861C690167EED66E90 /* History */,
+			);
+			path = BLE;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B140C2CC774CB0E123360FD0 /* HatchBLEGUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C80A5F14EA3F0FB9A377385D /* Build configuration list for PBXNativeTarget "HatchBLEGUI" */;
+			buildPhases = (
+				DD8DF29ED287F6EC47C371F5 /* Sources */,
+				E65C337919DB1E266A9D3DEC /* Frameworks */,
+				945D905D2D351D98B8697355 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HatchBLEGUI;
+			productName = HatchBLEGUI;
+			productReference = DEF93E8F8AC229A0D98BBEFA /* HatchBLEGUI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BD64E34F3B89E990E8D455E3 /* HatchBLEGUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5F67A3C835CCA79E70C6803 /* Build configuration list for PBXNativeTarget "HatchBLEGUITests" */;
+			buildPhases = (
+				27BF88746653AD4151C5902F /* Sources */,
+				0E4691503AC47E43A77A7F4C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				19A7FBCA10A205FCAFD6F090 /* PBXTargetDependency */,
+			);
+			name = HatchBLEGUITests;
+			productName = HatchBLEGUITests;
+			productReference = 970FB190220EDCE2E3BBCD1A /* HatchBLEGUITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EC553E7FBC3AD0AD7AB94BDF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B140C2CC774CB0E123360FD0 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					BD64E34F3B89E990E8D455E3 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = B140C2CC774CB0E123360FD0;
+					};
+				};
+			};
+			buildConfigurationList = 2D28AF850D615A19A9AC24E6 /* Build configuration list for PBXProject "HatchBLEGUI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1E7EC68E24D28B488C4B3DFC;
+			productRefGroup = 61DEB054F32CA5A5B7265A5E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B140C2CC774CB0E123360FD0 /* HatchBLEGUI */,
+				BD64E34F3B89E990E8D455E3 /* HatchBLEGUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		945D905D2D351D98B8697355 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB753BEB38834A07349FFBC1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		27BF88746653AD4151C5902F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9CFE66A979A6E9B445CC6F77 /* BLELoggerTests.swift in Sources */,
+				2EB92AC272D1D0F45891190E /* ConnectionHistoryTests.swift in Sources */,
+				0D3B292DE8289D52D63F683B /* ConnectionStateTests.swift in Sources */,
+				C2A9AC2003CB1430A7549323 /* HatchDeviceTests.swift in Sources */,
+				8B823A33E372F310D8230D1B /* RSSISampleTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD8DF29ED287F6EC47C371F5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34FFFA0CD0E97566F629A80D /* HatchBLEGUIApp.swift in Sources */,
+				FA755E41019BF0E42AB40638 /* CommandQueue.swift in Sources */,
+				5F6D77D9836B73C086E18D17 /* ConnectionState.swift in Sources */,
+				15293CF27A77B4EC7300758A /* HatchBLEManager.swift in Sources */,
+				FE1C25A61617F63E3B158E16 /* ConnectionHistory.swift in Sources */,
+				E056C53E87E7C3F7DFEECCB3 /* OTAUpdateManager.swift in Sources */,
+				CF8E3D0BDE6A7B2C40424CB7 /* WifiProvisioningManager.swift in Sources */,
+				31BEFF9AC6330244288808DA /* BLELogger.swift in Sources */,
+				57DFE0C9BEAAD62264E5F052 /* LogEntry.swift in Sources */,
+				307D40FE1C1DF66156947728 /* HatchDevice.swift in Sources */,
+				B360D3F2E30A3581E12EAAEF /* MockCBPeripheral.swift in Sources */,
+				6B428E46E4EEDE39DF336F2B /* SimulatedDevice.swift in Sources */,
+				5DF52CA399C7AB58574730A4 /* SimulatorBLEManager.swift in Sources */,
+				C4AB24D6ACF24669CC3A9621 /* SimulatorEngine.swift in Sources */,
+				ADFF9F88E6DF3269C4D09579 /* DeviceDetailView.swift in Sources */,
+				6F21B5410CA419B6F49B941B /* DeviceListSidebarView.swift in Sources */,
+				D833890B2EBE79E05F258B00 /* DevicesWindowView.swift in Sources */,
+				174007D57683148DA82B7A54 /* LogWindowView.swift in Sources */,
+				10B2BA0D2C3585FF543B11C5 /* PreferencesView.swift in Sources */,
+				3F13ABEA6EB53090161CCB95 /* SignalStrengthView.swift in Sources */,
+				B02BD05E3C1950F44010AD78 /* SimulatorControlView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		19A7FBCA10A205FCAFD6F090 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B140C2CC774CB0E123360FD0 /* HatchBLEGUI */;
+			targetProxy = 8D1DBB79479635436FF16A9C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		054724D979A96537D9137C7A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3155B59859356EFEC335B19E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HatchBLEGUI/App/HatchBLEGUI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = B8P24AZNQT;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = HatchBLEGUI/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hawksnest.hatchblegui;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6BDA0611EAE9EAAB3CD942FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HatchBLEGUI/App/HatchBLEGUI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = B8P24AZNQT;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = HatchBLEGUI/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hawksnest.hatchblegui;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9286807653D4E5EC904BCD26 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C1D110502CFFBD045C625F2E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = B8P24AZNQT;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hawksnest.hatchblegui.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HatchBLEGUI.app/Contents/MacOS/HatchBLEGUI";
+			};
+			name = Debug;
+		};
+		D747DAB722AB5EC06466EF66 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = B8P24AZNQT;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hawksnest.hatchblegui.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HatchBLEGUI.app/Contents/MacOS/HatchBLEGUI";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D28AF850D615A19A9AC24E6 /* Build configuration list for PBXProject "HatchBLEGUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9286807653D4E5EC904BCD26 /* Debug */,
+				054724D979A96537D9137C7A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C80A5F14EA3F0FB9A377385D /* Build configuration list for PBXNativeTarget "HatchBLEGUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3155B59859356EFEC335B19E /* Debug */,
+				6BDA0611EAE9EAAB3CD942FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D5F67A3C835CCA79E70C6803 /* Build configuration list for PBXNativeTarget "HatchBLEGUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1D110502CFFBD045C625F2E /* Debug */,
+				D747DAB722AB5EC06466EF66 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EC553E7FBC3AD0AD7AB94BDF /* Project object */;
+}
